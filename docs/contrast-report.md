@@ -1,0 +1,66 @@
+# Token contrast measurements
+
+Computed using WCAG relative luminance. Target 4.5:1 for ordinary text. These tests do not establish full WCAG conformance.
+
+| Theme | Text token | Background | Ratio | Result |
+| --- | --- | --- | --- | --- |
+| Obsidian | text | bg | 16.45 | Pass |
+| Obsidian | text | surface | 13.76 | Pass |
+| Obsidian | text | elevated | 10.5 | Pass |
+| Obsidian | secondary | bg | 10.59 | Pass |
+| Obsidian | secondary | surface | 8.86 | Pass |
+| Obsidian | secondary | elevated | 6.76 | Pass |
+| Obsidian | muted | bg | 7.61 | Pass |
+| Obsidian | muted | surface | 6.36 | Pass |
+| Obsidian | muted | elevated | 4.86 | Pass |
+| Obsidian | accent | bg | 10.62 | Pass |
+| Obsidian | accent | surface | 8.88 | Pass |
+| Obsidian | accent | elevated | 6.78 | Pass |
+| Obsidian | critical | bg | 10.68 | Pass |
+| Obsidian | critical | surface | 8.93 | Pass |
+| Obsidian | critical | elevated | 6.82 | Pass |
+| Obsidian | high | bg | 10.65 | Pass |
+| Obsidian | high | surface | 8.91 | Pass |
+| Obsidian | high | elevated | 6.8 | Pass |
+| Obsidian | medium | bg | 10.64 | Pass |
+| Obsidian | medium | surface | 8.9 | Pass |
+| Obsidian | medium | elevated | 6.79 | Pass |
+| Obsidian | low | bg | 10.62 | Pass |
+| Obsidian | low | surface | 8.88 | Pass |
+| Obsidian | low | elevated | 6.78 | Pass |
+| Obsidian | healthy | bg | 10.78 | Pass |
+| Obsidian | healthy | surface | 9.02 | Pass |
+| Obsidian | healthy | elevated | 6.88 | Pass |
+| Obsidian | unknown | bg | 10.59 | Pass |
+| Obsidian | unknown | surface | 8.86 | Pass |
+| Obsidian | unknown | elevated | 6.76 | Pass |
+| Porcelain | text | bg | 16.62 | Pass |
+| Porcelain | text | surface | 18.32 | Pass |
+| Porcelain | text | elevated | 14.01 | Pass |
+| Porcelain | secondary | bg | 7.08 | Pass |
+| Porcelain | secondary | surface | 7.8 | Pass |
+| Porcelain | secondary | elevated | 5.97 | Pass |
+| Porcelain | muted | bg | 5.46 | Pass |
+| Porcelain | muted | surface | 6.02 | Pass |
+| Porcelain | muted | elevated | 4.6 | Pass |
+| Porcelain | accent | bg | 10.27 | Pass |
+| Porcelain | accent | surface | 11.32 | Pass |
+| Porcelain | accent | elevated | 8.66 | Pass |
+| Porcelain | critical | bg | 7.07 | Pass |
+| Porcelain | critical | surface | 7.79 | Pass |
+| Porcelain | critical | elevated | 5.96 | Pass |
+| Porcelain | high | bg | 7.2 | Pass |
+| Porcelain | high | surface | 7.94 | Pass |
+| Porcelain | high | elevated | 6.07 | Pass |
+| Porcelain | medium | bg | 6.39 | Pass |
+| Porcelain | medium | surface | 7.04 | Pass |
+| Porcelain | medium | elevated | 5.38 | Pass |
+| Porcelain | low | bg | 10.27 | Pass |
+| Porcelain | low | surface | 11.32 | Pass |
+| Porcelain | low | elevated | 8.66 | Pass |
+| Porcelain | healthy | bg | 6.61 | Pass |
+| Porcelain | healthy | surface | 7.28 | Pass |
+| Porcelain | healthy | elevated | 5.57 | Pass |
+| Porcelain | unknown | bg | 7.08 | Pass |
+| Porcelain | unknown | surface | 7.8 | Pass |
+| Porcelain | unknown | elevated | 5.97 | Pass |

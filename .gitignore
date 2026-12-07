@@ -1,0 +1,51 @@
+# Frontend
+node_modules/
+dist/
+.vite/
+coverage/
+npm-debug.log*
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Secrets
+.env
+.env.*
+!.env.example
+# Datasets and model artifacts
+ml/datasets/*
+!ml/datasets/README.md
+!ml/datasets/.gitkeep
+ml/artifacts/*
+!ml/artifacts/README.md
+!ml/artifacts/.gitkeep
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.pth
+.ipynb_checkpoints/
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+postgres_data/
+# Sensitive telemetry
+*.pcap
+*.pcapng
+*.log
+logs/
+telemetry_data/
+# Editor and system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

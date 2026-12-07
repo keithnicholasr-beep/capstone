@@ -1,0 +1,655 @@
+{
+  "metadata": {
+    "source": "synthetic-development-fixtures",
+    "snapshot_at": "2026-11-30T09:55:00Z",
+    "live": false
+  },
+  "hosts": [
+    {
+      "id": "host-01",
+      "hostname": "atlas-workstation",
+      "os": "Windows 11",
+      "cpu_percent": 24,
+      "memory_percent": 48,
+      "status": "Demo",
+      "last_observed": "2026-11-30T09:55:00Z",
+      "ip": "10.20.0.11"
+    },
+    {
+      "id": "host-02",
+      "hostname": "cedar-server",
+      "os": "Ubuntu 24.04",
+      "cpu_percent": 12,
+      "memory_percent": 36,
+      "status": "Demo",
+      "last_observed": "2026-11-30T09:55:00Z",
+      "ip": "10.20.0.12"
+    },
+    {
+      "id": "host-03",
+      "hostname": "birch-laptop",
+      "os": "Windows 11",
+      "cpu_percent": 8,
+      "memory_percent": 42,
+      "status": "Demo",
+      "last_observed": "2026-11-30T09:55:00Z",
+      "ip": "10.20.0.13"
+    },
+    {
+      "id": "host-04",
+      "hostname": "elm-gateway",
+      "os": "Debian 12",
+      "cpu_percent": 18,
+      "memory_percent": 29,
+      "status": "Demo",
+      "last_observed": "2026-11-30T09:55:00Z",
+      "ip": "10.20.0.14"
+    }
+  ],
+  "processes": [
+    {
+      "id": "proc-01",
+      "host_id": "host-01",
+      "name": "browser.exe",
+      "pid": 1201,
+      "executable_path": "C:/Program Files/Demo/browser.exe",
+      "started_at": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "proc-02",
+      "host_id": "host-02",
+      "name": "demo-agent",
+      "pid": 1202,
+      "executable_path": "/opt/demo/agent",
+      "started_at": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "proc-03",
+      "host_id": "host-03",
+      "name": "updater.exe",
+      "pid": 1203,
+      "executable_path": "C:/Demo/updater.exe",
+      "started_at": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "proc-04",
+      "host_id": "host-04",
+      "name": "gateway",
+      "pid": 1204,
+      "executable_path": "/opt/demo/gateway",
+      "started_at": "2026-11-30T08:00:00Z"
+    }
+  ],
+  "flows": [
+    {
+      "id": "flow-001",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "destination_ip": "192.0.2.21",
+      "source_port": 51001,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 157,
+      "packet_count": 24,
+      "byte_count": 15360,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:03:00Z"
+    },
+    {
+      "id": "flow-002",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "destination_ip": "192.0.2.22",
+      "source_port": 51002,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 194,
+      "packet_count": 33,
+      "byte_count": 21120,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:05:00Z"
+    },
+    {
+      "id": "flow-003",
+      "host_id": "host-03",
+      "process_id": "proc-03",
+      "source_ip": "10.20.0.13",
+      "destination_ip": "192.0.2.23",
+      "source_port": 51003,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 231,
+      "packet_count": 42,
+      "byte_count": 26880,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:07:00Z"
+    },
+    {
+      "id": "flow-004",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "destination_ip": "192.0.2.24",
+      "source_port": 51004,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 268,
+      "packet_count": 51,
+      "byte_count": 32640,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:09:00Z"
+    },
+    {
+      "id": "flow-005",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "destination_ip": "192.0.2.25",
+      "source_port": 51005,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 305,
+      "packet_count": 60,
+      "byte_count": 38400,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:11:00Z"
+    },
+    {
+      "id": "flow-006",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "destination_ip": "192.0.2.26",
+      "source_port": 51006,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 342,
+      "packet_count": 69,
+      "byte_count": 44160,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:13:00Z"
+    },
+    {
+      "id": "flow-007",
+      "host_id": "host-03",
+      "process_id": "proc-03",
+      "source_ip": "10.20.0.13",
+      "destination_ip": "192.0.2.27",
+      "source_port": 51007,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 379,
+      "packet_count": 78,
+      "byte_count": 49920,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:15:00Z"
+    },
+    {
+      "id": "flow-008",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "destination_ip": "192.0.2.28",
+      "source_port": 51008,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 416,
+      "packet_count": 87,
+      "byte_count": 55680,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:17:00Z"
+    },
+    {
+      "id": "flow-009",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "destination_ip": "192.0.2.29",
+      "source_port": 51009,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 453,
+      "packet_count": 96,
+      "byte_count": 61440,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:19:00Z"
+    },
+    {
+      "id": "flow-010",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "destination_ip": "192.0.2.30",
+      "source_port": 51010,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 490,
+      "packet_count": 105,
+      "byte_count": 67200,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:21:00Z"
+    },
+    {
+      "id": "flow-011",
+      "host_id": "host-03",
+      "process_id": "proc-03",
+      "source_ip": "10.20.0.13",
+      "destination_ip": "192.0.2.31",
+      "source_port": 51011,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 527,
+      "packet_count": 114,
+      "byte_count": 72960,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:23:00Z"
+    },
+    {
+      "id": "flow-012",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "destination_ip": "192.0.2.32",
+      "source_port": 51012,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 564,
+      "packet_count": 123,
+      "byte_count": 78720,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:25:00Z"
+    },
+    {
+      "id": "flow-013",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "destination_ip": "192.0.2.33",
+      "source_port": 51013,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 601,
+      "packet_count": 132,
+      "byte_count": 84480,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:27:00Z"
+    },
+    {
+      "id": "flow-014",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "destination_ip": "192.0.2.34",
+      "source_port": 51014,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 638,
+      "packet_count": 141,
+      "byte_count": 90240,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:29:00Z"
+    },
+    {
+      "id": "flow-015",
+      "host_id": "host-03",
+      "process_id": "proc-03",
+      "source_ip": "10.20.0.13",
+      "destination_ip": "192.0.2.35",
+      "source_port": 51015,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 675,
+      "packet_count": 150,
+      "byte_count": 96000,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:31:00Z"
+    },
+    {
+      "id": "flow-016",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "destination_ip": "192.0.2.36",
+      "source_port": 51016,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 712,
+      "packet_count": 159,
+      "byte_count": 101760,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:33:00Z"
+    },
+    {
+      "id": "flow-017",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "destination_ip": "192.0.2.37",
+      "source_port": 51017,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 749,
+      "packet_count": 168,
+      "byte_count": 107520,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:35:00Z"
+    },
+    {
+      "id": "flow-018",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "destination_ip": "192.0.2.38",
+      "source_port": 51018,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 786,
+      "packet_count": 177,
+      "byte_count": 113280,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:37:00Z"
+    },
+    {
+      "id": "flow-019",
+      "host_id": "host-03",
+      "process_id": "proc-03",
+      "source_ip": "10.20.0.13",
+      "destination_ip": "192.0.2.39",
+      "source_port": 51019,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 823,
+      "packet_count": 186,
+      "byte_count": 119040,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:39:00Z"
+    },
+    {
+      "id": "flow-020",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "destination_ip": "192.0.2.40",
+      "source_port": 51020,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 860,
+      "packet_count": 195,
+      "byte_count": 124800,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:41:00Z"
+    },
+    {
+      "id": "flow-021",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "destination_ip": "192.0.2.41",
+      "source_port": 51021,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 897,
+      "packet_count": 204,
+      "byte_count": 130560,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:43:00Z"
+    },
+    {
+      "id": "flow-022",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "destination_ip": "192.0.2.42",
+      "source_port": 51022,
+      "destination_port": 53,
+      "protocol": "UDP",
+      "duration_ms": 934,
+      "packet_count": 213,
+      "byte_count": 136320,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:45:00Z"
+    },
+    {
+      "id": "flow-023",
+      "host_id": "host-03",
+      "process_id": "proc-03",
+      "source_ip": "10.20.0.13",
+      "destination_ip": "192.0.2.43",
+      "source_port": 51023,
+      "destination_port": 22,
+      "protocol": "TCP",
+      "duration_ms": 971,
+      "packet_count": 222,
+      "byte_count": 142080,
+      "status": "Unreviewed",
+      "observed_at": "2026-11-30T09:47:00Z"
+    },
+    {
+      "id": "flow-024",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "destination_ip": "192.0.2.44",
+      "source_port": 51024,
+      "destination_port": 443,
+      "protocol": "TCP",
+      "duration_ms": 1008,
+      "packet_count": 231,
+      "byte_count": 147840,
+      "status": "Flagged fixture",
+      "observed_at": "2026-11-30T09:49:00Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "ALT-0001",
+      "title": "Unusual outbound session",
+      "severity": "Critical",
+      "flow_id": "flow-024",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "detected_at": "2026-11-30T09:49:00Z",
+      "created_at": "2026-11-30T09:49:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Open",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:49:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:49:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ALT-0002",
+      "title": "Repeated remote connection",
+      "severity": "High",
+      "flow_id": "flow-021",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "detected_at": "2026-11-30T09:43:00Z",
+      "created_at": "2026-11-30T09:43:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Investigating",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:43:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:43:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ALT-0003",
+      "title": "Unexpected destination",
+      "severity": "High",
+      "flow_id": "flow-018",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "detected_at": "2026-11-30T09:37:00Z",
+      "created_at": "2026-11-30T09:37:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Open",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:37:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:37:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ALT-0004",
+      "title": "Elevated transfer volume",
+      "severity": "Medium",
+      "flow_id": "flow-015",
+      "host_id": "host-03",
+      "process_id": "proc-03",
+      "source_ip": "10.20.0.13",
+      "detected_at": "2026-11-30T09:31:00Z",
+      "created_at": "2026-11-30T09:31:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Open",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:31:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:31:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ALT-0005",
+      "title": "Unusual outbound session",
+      "severity": "Medium",
+      "flow_id": "flow-012",
+      "host_id": "host-04",
+      "process_id": "proc-04",
+      "source_ip": "10.20.0.14",
+      "detected_at": "2026-11-30T09:25:00Z",
+      "created_at": "2026-11-30T09:25:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Resolved",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:25:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:25:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ALT-0006",
+      "title": "Repeated remote connection",
+      "severity": "Medium",
+      "flow_id": "flow-009",
+      "host_id": "host-01",
+      "process_id": "proc-01",
+      "source_ip": "10.20.0.11",
+      "detected_at": "2026-11-30T09:19:00Z",
+      "created_at": "2026-11-30T09:19:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Open",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:19:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:19:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ALT-0007",
+      "title": "Unexpected destination",
+      "severity": "Low",
+      "flow_id": "flow-006",
+      "host_id": "host-02",
+      "process_id": "proc-02",
+      "source_ip": "10.20.0.12",
+      "detected_at": "2026-11-30T09:13:00Z",
+      "created_at": "2026-11-30T09:13:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Resolved",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:13:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:13:05Z"
+        }
+      ]
+    },
+    {
+      "id": "ALT-0008",
+      "title": "Elevated transfer volume",
+      "severity": "Low",
+      "flow_id": "flow-003",
+      "host_id": null,
+      "process_id": null,
+      "source_ip": "10.20.0.13",
+      "detected_at": "2026-11-30T09:07:00Z",
+      "created_at": "2026-11-30T09:07:05Z",
+      "predicted_class": null,
+      "model_confidence": null,
+      "correlation_confidence": null,
+      "status": "Open",
+      "explanation": null,
+      "timeline": [
+        {
+          "label": "Network observation fixture",
+          "timestamp": "2026-11-30T09:07:00Z"
+        },
+        {
+          "label": "Alert fixture created",
+          "timestamp": "2026-11-30T09:07:05Z"
+        }
+      ]
+    }
+  ]
+}
